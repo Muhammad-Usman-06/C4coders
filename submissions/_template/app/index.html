@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HaqFee Pakistan (حق فیس) — Official Fee Guide & Overcharge Checker</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (English) & Noto Sans Arabic (Clean Urdu) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/tailwind.config.js"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col selection:bg-pak-100 selection:text-pak-900">
+
+  <!-- =====================================================================
+       STICKY TOP NAVBAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-pak-900 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand Logo -->
+        <button onclick="switchTab('services')" class="flex items-center gap-2.5 text-start focus:outline-none group">
+          <div class="w-10 h-10 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center shadow-inner group-hover:bg-white/25 transition">
+            <i data-lucide="shield-check" class="w-6 h-6 text-emerald-300"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-extrabold text-lg tracking-tight leading-none" id="brand-title">HaqFee Pakistan</span>
+              <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 border border-amber-400/30 px-2 py-0.5 rounded-full">C4coders</span>
+            </div>
+            <p class="text-xs text-emerald-200/90 mt-0.5 leading-none" id="brand-subtitle">Official Fees • Zero Bribes</p>
+          </div>
+        </button>
+
+        <!-- Right Controls: Language Toggle & Quick Report -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button onclick="openWizardModal()" class="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-800/80 hover:bg-emerald-700 text-xs font-semibold text-emerald-100 border border-emerald-600/50 transition">
+            <i data-lucide="sparkles" class="w-4 h-4 text-amber-300"></i>
+            <span id="nav-wizard-btn">First-Time Wizard</span>
+          </button>
+
+          <button onclick="toggleLanguage()" id="lang-toggle-btn" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white text-pak-900 hover:bg-emerald-50 font-bold text-sm shadow-sm transition active:scale-95">
+            <i data-lucide="languages" class="w-4 h-4 text-pak-800"></i>
+            <span id="lang-toggle-label">اردو</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sub-Navigation Tabs (Scrollable on Mobile) -->
+    <nav class="bg-white border-b border-slate-200 text-slate-600">
+      <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-2" id="main-tabs">
+          <!-- Tabs injected by JS -->
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =====================================================================
+       QUAID-E-AZAM QUOTE BANNER
+       ===================================================================== -->
+  <div class="bg-gradient-to-r from-pak-900 via-pak-800 to-pak-900 text-emerald-50 border-b border-emerald-800/50 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-start">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-amber-500/20 text-amber-300 shrink-0">
+          <i data-lucide="quote" class="w-3.5 h-3.5"></i>
+        </span>
+        <p class="text-xs sm:text-sm font-medium italic text-emerald-100" id="quaid-quote-text"></p>
+      </div>
+      <span class="text-[11px] font-semibold text-amber-300 shrink-0" id="quaid-quote-author"></span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MAIN CONTENT CONTAINER
+       ===================================================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- *******************************************************************
+         TAB 1: SERVICES & GUIDE
+         ******************************************************************* -->
+    <section id="tab-services" class="tab-section fade-in space-y-6">
+      <!-- Hero & Search Card -->
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-5 sm:p-8 relative overflow-hidden">
+        <div class="absolute -top-16 -end-16 w-48 h-48 bg-pak-50 rounded-full blur-2xl opacity-70 pointer-events-none"></div>
+        <div class="relative z-10 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pak-50 border border-pak-100 text-pak-800 text-xs font-bold mb-3">
+            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+            <span id="hero-badge">Verified Official Schedules • Dec 2026</span>
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight" id="hero-title"></h1>
+          <p class="text-slate-600 mt-2.5 text-sm sm:text-base" id="hero-desc"></p>
+
+          <!-- Search Input -->
+          <div class="mt-5 flex flex-col sm:flex-row gap-3">
+            <div class="relative flex-1">
+              <i data-lucide="search" class="w-5 h-5 text-slate-400 absolute top-1/2 -translate-y-1/2 start-3.5"></i>
+              <input type="text" id="service-search" oninput="renderServicesGrid()"
+                class="w-full ps-11 pe-4 py-3.5 rounded-2xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-pak-800 focus:ring-2 focus:ring-pak-800/20 outline-none text-sm transition"
+                placeholder="" />
+            </div>
+            <button onclick="openWizardModal()" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-pak-800 hover:bg-pak-900 text-white font-bold text-sm shadow-sm transition active:scale-95 shrink-0">
+              <i data-lucide="wand-2" class="w-4 h-4 text-amber-300"></i>
+              <span id="hero-wizard-btn"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="mt-6 flex flex-wrap items-center gap-2" id="category-pills">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Services Grid -->
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Service Cards Populated by JS -->
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         TAB 2: FEE CHECKER ("IS THIS TOO HIGH?")
+         ******************************************************************* -->
+    <section id="tab-checker" class="tab-section hidden fade-in space-y-6">
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+          <div>
+            <h2 class="text-2xl font-extrabold text-slate-900 flex items-center gap-2">
+              <i data-lucide="calculator" class="w-6 h-6 text-pak-800"></i>
+              <span id="checker-title"></span>
+            </h2>
+            <p class="text-sm text-slate-600 mt-1" id="checker-subtitle"></p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold self-start">
+            <i data-lucide="shield-alert" class="w-4 h-4"></i>
+            <span id="checker-badge"></span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Left Inputs -->
+          <div class="lg:col-span-5 space-y-4 bg-slate-50 p-5 rounded-2xl border border-slate-200">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" id="lbl-chk-service"></label>
+              <select id="chk-service" onchange="onCheckerServiceChange()" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-white text-sm font-medium focus:border-pak-800 focus:ring-2 focus:ring-pak-800/20 outline-none"></select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" id="lbl-chk-tier"></label>
+              <select id="chk-tier" onchange="calculateFeeCheck()" class="w-full px-3.5 py-3 rounded-xl border border-slate-300 bg-white text-sm font-medium focus:border-pak-800 focus:ring-2 focus:ring-pak-800/20 outline-none"></select>
+            </div>
+
+            <!-- Official Fee Mini Display -->
+            <div class="p-3.5 rounded-xl bg-pak-50 border border-pak-100 flex items-center justify-between">
+              <div>
+                <p class="text-xs font-semibold text-pak-800" id="lbl-chk-official-ref"></p>
+                <p class="text-[11px] text-slate-500 mt-0.5" id="chk-source-note"></p>
+              </div>
+              <div class="text-end">
+                <span class="text-lg font-extrabold text-pak-900" id="chk-official-display">PKR 0</span>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" id="lbl-chk-asked"></label>
+              <div class="relative">
+                <span class="absolute top-1/2 -translate-y-1/2 start-3.5 text-sm font-bold text-slate-400">PKR</span>
+                <input type="number" min="0" id="chk-asked-input" oninput="calculateFeeCheck()"
+                  class="w-full ps-14 pe-4 py-3.5 rounded-xl border border-slate-300 bg-white text-base font-bold text-slate-900 focus:border-pak-800 focus:ring-2 focus:ring-pak-800/20 outline-none"
+                  placeholder="0" />
+              </div>
+              <!-- Quick Test Chips -->
+              <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+                <span class="text-[11px] font-semibold text-slate-500" id="lbl-quick-test"></span>
+                <button type="button" onclick="setQuickAsked(2500)" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-pak-600 text-xs font-semibold text-slate-700 transition">PKR 2,500</button>
+                <button type="button" onclick="setQuickAsked(6000)" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-pak-600 text-xs font-semibold text-slate-700 transition">PKR 6,000</button>
+                <button type="button" onclick="setQuickAsked(9500)" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:border-pak-600 text-xs font-semibold text-slate-700 transition">PKR 9,500</button>
+              </div>
+            </div>
+
+            <!-- Optional Courier Fee Toggle -->
+            <label class="flex items-start gap-3 p-3 rounded-xl bg-white border border-slate-200 cursor-pointer hover:border-pak-600 transition">
+              <input type="checkbox" id="chk-courier-toggle" onchange="calculateFeeCheck()" class="mt-0.5 w-4 h-4 accent-pak-800 rounded" />
+              <div>
+                <span class="text-xs font-bold text-slate-800 block" id="lbl-chk-courier"></span>
+                <span class="text-[11px] text-slate-500" id="lbl-chk-courier-desc"></span>
+              </div>
+            </label>
+          </div>
+
+          <!-- Right Dynamic Analysis Panel -->
+          <div class="lg:col-span-7 flex flex-col justify-between bg-white rounded-2xl border border-slate-200 p-5 sm:p-6" id="chk-result-panel">
+            <!-- Populated dynamically by calculateFeeCheck() -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         TAB 3: DOCUMENT CHECKLIST
+         ******************************************************************* -->
+    <section id="tab-checklist" class="tab-section hidden fade-in space-y-6">
+      <div id="print-checklist-area" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-200">
+          <div>
+            <h2 class="text-2xl font-extrabold text-slate-900 flex items-center gap-2">
+              <i data-lucide="clipboard-check" class="w-6 h-6 text-pak-800"></i>
+              <span id="checklist-title"></span>
+            </h2>
+            <p class="text-sm text-slate-600 mt-1" id="checklist-subtitle"></p>
+          </div>
+          <div class="flex items-center gap-2 no-print">
+            <button onclick="resetCurrentChecklist()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-100 text-xs font-bold text-slate-700 transition">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+              <span id="btn-reset-checklist"></span>
+            </button>
+            <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-pak-800 hover:bg-pak-900 text-xs font-bold text-white transition">
+              <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+              <span id="btn-print-checklist"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service Selector & Progress -->
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-6 no-print">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5" id="lbl-cl-select"></label>
+            <select id="cl-service-select" onchange="renderChecklist()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 text-sm font-bold text-slate-800 focus:bg-white focus:border-pak-800 outline-none"></select>
+          </div>
+          <div class="md:col-span-6 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+            <div class="flex items-center justify-between text-xs font-bold mb-2">
+              <span class="text-slate-600" id="lbl-cl-progress"></span>
+              <span class="text-pak-800" id="cl-progress-text">0 / 0 (0%)</span>
+            </div>
+            <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+              <div id="cl-progress-bar" class="h-full bg-pak-800 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 100% Celebration Banner -->
+        <div id="cl-ready-banner" class="hidden mt-5 p-4 rounded-2xl bg-emerald-50 border border-emerald-300 flex items-center gap-3 fade-in">
+          <div class="w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0">
+            <i data-lucide="party-popper" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h4 class="font-extrabold text-emerald-900 text-sm" id="cl-ready-title"></h4>
+            <p class="text-xs text-emerald-700 mt-0.5" id="cl-ready-desc"></p>
+          </div>
+        </div>
+
+        <!-- Checklist Items -->
+        <div id="cl-items-container" class="mt-6 space-y-3">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         TAB 4: ANONYMOUS REPORT & LIVE TRANSPARENCY DASHBOARD
+         ******************************************************************* -->
+    <section id="tab-report" class="tab-section hidden fade-in space-y-6">
+      <!-- KPI Stat Cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4" id="dashboard-kpis">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left: Anonymous Report Form -->
+        <div class="lg:col-span-5 bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-6">
+          <div class="flex items-center gap-2 mb-2">
+            <i data-lucide="megaphone" class="w-5 h-5 text-rose-600"></i>
+            <h2 class="text-xl font-extrabold text-slate-900" id="rep-form-title"></h2>
+          </div>
+
+          <!-- Privacy Guarantee Badge -->
+          <div class="p-3 rounded-xl bg-pak-50 border border-pak-100 flex items-start gap-2.5 mb-5">
+            <i data-lucide="lock" class="w-4 h-4 text-pak-800 shrink-0 mt-0.5"></i>
+            <p class="text-xs font-semibold text-pak-900" id="rep-privacy-badge"></p>
+          </div>
+
+          <form id="overcharge-form" onsubmit="submitOverchargeReport(event)" class="space-y-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-service"></label>
+              <select id="rep-service" onchange="onReportServiceChange()" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:bg-white focus:border-pak-800 outline-none"></select>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-tier"></label>
+                <select id="rep-tier" onchange="updateReportOfficialFee()" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:bg-white focus:border-pak-800 outline-none"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-city"></label>
+                <select id="rep-city" required class="w-full px-3 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:bg-white focus:border-pak-800 outline-none"></select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-office"></label>
+              <input type="text" id="rep-office" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm focus:bg-white focus:border-pak-800 outline-none" placeholder="" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-official"></label>
+                <input type="text" id="rep-official" readonly class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-slate-100 text-sm font-bold text-slate-600 cursor-not-allowed" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-asked"></label>
+                <input type="number" id="rep-asked" min="1" required oninput="updateReportExtraPreview()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-bold text-rose-700 focus:border-rose-500 outline-none" placeholder="e.g. 3000" />
+              </div>
+            </div>
+
+            <!-- Live Extra Preview -->
+            <div id="rep-extra-preview" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-between text-xs font-bold text-rose-800">
+              <span id="lbl-rep-extra-calc"></span>
+              <span id="rep-extra-amount" class="text-sm font-extrabold"></span>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-who"></label>
+              <select id="rep-who" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm font-medium focus:bg-white focus:border-pak-800 outline-none"></select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1" id="lbl-rep-note"></label>
+              <textarea id="rep-note" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50 text-sm focus:bg-white focus:border-pak-800 outline-none" placeholder=""></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm shadow-sm transition active:scale-95 flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span id="btn-submit-report"></span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Charts & Live Community Feed -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- 2 Charts Row -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5">
+              <h3 class="text-sm font-extrabold text-slate-800 mb-3" id="chart1-title"></h3>
+              <div class="h-52 relative">
+                <canvas id="chart-category"></canvas>
+              </div>
+            </div>
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5">
+              <h3 class="text-sm font-extrabold text-slate-800 mb-3" id="chart2-title"></h3>
+              <div class="h-52 relative">
+                <canvas id="chart-city"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Filterable Community Feed -->
+          <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+              <div>
+                <h3 class="text-base font-extrabold text-slate-900 flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500 animate-pulse"></span>
+                  <span id="feed-title"></span>
+                </h3>
+                <p class="text-xs text-slate-500 mt-0.5" id="feed-subtitle"></p>
+              </div>
+              <button onclick="exportReportsCSV()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 transition self-start">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span id="btn-export-csv"></span>
+              </button>
+            </div>
+
+            <!-- Feed Filters -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4">
+              <select id="feed-filter-city" onchange="renderReportsFeed()" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold outline-none"></select>
+              <select id="feed-filter-cat" onchange="renderReportsFeed()" class="px-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs font-semibold outline-none"></select>
+            </div>
+
+            <!-- Reports List -->
+            <div id="reports-feed-list" class="space-y-3 max-h-[420px] overflow-y-auto pe-1">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         TAB 5: RIGHTS, ANTI-TOUT GUIDE & OFFICIAL HELPLINES
+         ******************************************************************* -->
+    <section id="tab-rights" class="tab-section hidden fade-in space-y-6">
+      <!-- What to Say Scripts -->
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-8">
+        <div class="mb-5">
+          <h2 class="text-2xl font-extrabold text-slate-900 flex items-center gap-2">
+            <i data-lucide="message-square-quote" class="w-6 h-6 text-pak-800"></i>
+            <span id="rights-scripts-title"></span>
+          </h2>
+          <p class="text-sm text-slate-600 mt-1" id="rights-scripts-sub"></p>
+        </div>
+        <div id="scripts-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Official Digital Self-Service Portals -->
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-8">
+        <div class="mb-5">
+          <h2 class="text-xl font-extrabold text-slate-900 flex items-center gap-2">
+            <i data-lucide="globe" class="w-5 h-5 text-pak-800"></i>
+            <span id="rights-portals-title"></span>
+          </h2>
+          <p class="text-sm text-slate-600 mt-1" id="rights-portals-sub"></p>
+        </div>
+        <div id="portals-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Official Anti-Corruption & Complaint Helplines -->
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-5 sm:p-8">
+        <div class="mb-5">
+          <h2 class="text-xl font-extrabold text-slate-900 flex items-center gap-2">
+            <i data-lucide="phone-call" class="w-5 h-5 text-rose-600"></i>
+            <span id="rights-helplines-title"></span>
+          </h2>
+          <p class="text-sm text-slate-600 mt-1" id="rights-helplines-sub"></p>
+        </div>
+        <div id="helplines-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="bg-slate-900 text-slate-300 mt-12 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-slate-800 pb-6">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-pak-800 flex items-center justify-center text-white">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p class="font-extrabold text-white text-sm" id="footer-brand"></p>
+            <p class="text-xs text-slate-400" id="footer-team"></p>
+          </div>
+        </div>
+        <div class="text-xs text-slate-400 max-w-xl" id="footer-disclaimer"></div>
+      </div>
+      <div class="pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <span id="footer-copy"></span>
+        <span class="text-emerald-400 font-semibold" id="footer-tagline"></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: SERVICE DETAIL DRAWER / MODAL
+       ===================================================================== -->
+  <div id="service-detail-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 fade-in relative" id="service-detail-content">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: OFFICIAL FEE PROOF CARD (FOR SHOWING AT OFFICE)
+       ===================================================================== -->
+  <div id="proof-card-modal" class="fixed inset-0 z-50 hidden bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl overflow-hidden border-2 border-pak-800 fade-in" id="proof-card-content">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: FIRST-TIME APPLICANT 2-CLICK WIZARD
+       ===================================================================== -->
+  <div id="wizard-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 fade-in" id="wizard-content">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 4: REPORT CONFIRMATION MODAL
+       ===================================================================== -->
+  <div id="report-confirm-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 text-center fade-in" id="report-confirm-content">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION
+       ===================================================================== -->
+  <div id="toast" class="fixed bottom-5 start-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-lg text-xs font-bold flex items-center gap-2">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-msg"></span>
+  </div>
+
+  <!-- =====================================================================
+       APPLICATION JAVASCRIPT
+       ===================================================================== -->
+  <script src="/app.js"></script>
+</body>
+</html>
