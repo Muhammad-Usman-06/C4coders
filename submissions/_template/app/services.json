@@ -1,0 +1,14 @@
+[
+{"id":"cnic","name":["CNIC (first time)","شناختی کارڈ (پہلی بار)"],
+"variants":[[["Normal","عام"],500,["30 days","30 دن"]],[["Urgent","ارجنٹ"],1500,["12 days","12 دن"]]],
+"documents":[["Birth certificate","پیدائش کا سرٹیفکیٹ"],["Parent's CNIC copy","والدین کے شناختی کارڈ کی کاپی"],["Proof of address","پتے کا ثبوت"]],
+"steps":[["Get a token","ٹوکن لیں"],["Submit documents","کاغذات جمع کرائیں"],["Photo and fingerprints","تصویر اور انگلیوں کے نشان"],["Collect CNIC","شناختی کارڈ وصول کریں"]]},
+{"id":"passport","name":["Passport (first time, 36 pages, 5 years)","پاسپورٹ (پہلی بار، 36 صفحات، 5 سال)"],
+"variants":[[["Normal","عام"],4000,["21 days","21 دن"]],[["Urgent","ارجنٹ"],7000,["7 days","7 دن"]]],
+"documents":[["Original CNIC","اصل شناختی کارڈ"],["CNIC copy","شناختی کارڈ کی کاپی"],["Fee receipt","فیس کی رسید"]],
+"steps":[["Pay the fee","فیس ادا کریں"],["Get a token","ٹوکن لیں"],["Photo and fingerprints","تصویر اور انگلیوں کے نشان"],["Interview","انٹرویو"],["Collect passport","پاسپورٹ وصول کریں"]]},
+{"id":"licence","name":["Driving licence (Punjab, car)","ڈرائیونگ لائسنس (پنجاب، کار)"],
+"variants":[[["Learner permit","لرنر پرمٹ"],300,["Same day","اسی دن"]],[["Regular licence","مستقل لائسنس"],2000,["14 days","14 دن"]]],
+"documents":[["CNIC copy","شناختی کارڈ کی کاپی"],["Photographs","تصاویر"],["Medical certificate","طبی سرٹیفکیٹ"],["Learner permit (for regular licence)","لرنر پرمٹ (مستقل لائسنس کے لیے)"]],
+"steps":[["Get learner permit","لرنر پرمٹ حاصل کریں"],["Complete waiting period","انتظار کی مدت پوری کریں"],["Take sign and driving tests","اشاروں اور ڈرائیونگ کا امتحان دیں"],["Collect licence","لائسنس وصول کریں"]]}
+]

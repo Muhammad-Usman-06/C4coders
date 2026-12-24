@@ -1,0 +1,956 @@
+[
+  {
+    "id": "nadra-new-cnic",
+    "category": "nadra",
+    "icon": "id-card",
+    "sourceName": "nadra.gov.pk",
+    "sourceUrl": "https://www.nadra.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "New Smart CNIC (First-Time 18+)",
+      "ur": "نیا سمارٹ شناختی کارڈ (پہلی بار 18+)"
+    },
+    "shortDesc": {
+      "en": "First-time Computerized National Identity Card for Pakistani citizens turning 18.",
+      "ur": "18 سال کی عمر کو پہنچنے والے پاکستانی شہریوں کے لیے پہلا شناختی کارڈ۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "NADRA Cash Counter (Receipt)",
+        "e-Sahulat",
+        "Pak-Identity App (Card/JazzCash/Easypaisa)"
+      ],
+      "ur": [
+        "نادرا کیش کاؤنٹر (کمپیوٹرائزڈ رسید)",
+        "ای سہولت",
+        "پاک آئیڈینٹٹی ایپ (ایزی پیسہ/جاز کیش)"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "Regular Non-Smart (First-Time FREE)",
+          "ur": "عام غیر سمارٹ (پہلی بار مفت)"
+        },
+        "fee": 0,
+        "time": {
+          "en": "31 Days",
+          "ur": "31 دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Smart CNIC — Normal",
+          "ur": "سمارٹ کارڈ — نارمل"
+        },
+        "fee": 750,
+        "time": {
+          "en": "31 Days",
+          "ur": "31 دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Smart CNIC — Urgent",
+          "ur": "سمارٹ کارڈ — ارجنٹ"
+        },
+        "fee": 1500,
+        "time": {
+          "en": "15 Days",
+          "ur": "15 دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Smart CNIC — Executive",
+          "ur": "سمارٹ کارڈ — ایگزیکٹو"
+        },
+        "fee": 2500,
+        "time": {
+          "en": "7 Days",
+          "ur": "7 دن"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Visit nearest NADRA Registration Center (NRC) with one blood relative (parent/sibling).",
+        "Take a FREE queue token from the entrance counter.",
+        "Complete photograph, fingerprints (biometrics), and signature at the data entry counter.",
+        "Verify your printed data form carefully (spelling in English & Urdu).",
+        "Pay the exact official fee at the NADRA fee counter and collect your Tracking Receipt."
+      ],
+      "ur": [
+        "قریبی نادرا سینٹر کسی ایک خونی رشتہ دار (والدین یا بہن بھائی) کے ساتھ جائیں۔",
+        "داخلی کاؤنٹر سے مفت ٹوکن حاصل کریں۔",
+        "ڈیٹا انٹری کاؤنٹر پر تصویر، فنگر پرنٹس اور دستخط مکمل کروائیں۔",
+        "اپنے پرنٹ شدہ فارم پر انگریزی اور اردو ہجے اچھی طرح چیک کریں۔",
+        "نادرا فیس کاؤنٹر پر عین سرکاری فیس جمع کروائیں اور ٹریکنگ رسید حاصل کریں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "First-time Regular (non-smart) CNIC is PKR 0 (FREE). Touts outside often charge PKR 500–1,500 for \"form filling\" or \"fast token\" — NADRA data entry is completely paperless and free!",
+      "ur": "پہلی بار عام (غیر سمارٹ) شناختی کارڈ بالکل مفت (0 روپے) ہے۔ باہر کھڑے ایجنٹ \"فارم بھرنے\" یا \"جلدی ٹوکن\" کے نام پر 500 سے 1500 روپے مانگتے ہیں — نادرا میں کوئی فارم نہیں بھرنا پڑتا!"
+    },
+    "documents": [
+      {
+        "en": "Original Child Registration Certificate (CRC / B-Form)",
+        "ur": "اصل بے فارم (CRC)",
+        "tip": {
+          "en": "Mandatory for all first-time 18+ applicants.",
+          "ur": "پہلی بار 18 سال کی عمر میں لازمی ہے۔"
+        }
+      },
+      {
+        "en": "Original CNIC of Father or Mother",
+        "ur": "والد یا والدہ کا اصل شناختی کارڈ",
+        "tip": {
+          "en": "At least one parent or blood relative must accompany you for biometric verification.",
+          "ur": "بائیومیٹرک تصدیق کے لیے والدین یا خونی رشتہ دار کا ساتھ ہونا ضروری ہے۔"
+        }
+      },
+      {
+        "en": "Matric Certificate / Birth Certificate (if available)",
+        "ur": "میٹرک سند یا پیدائش سرٹیفکیٹ (اگر موجود ہو)",
+        "tip": {
+          "en": "Helps confirm exact Date of Birth and English spelling.",
+          "ur": "تاریخ پیدائش اور انگریزی ہجے کی تصدیق میں مدد ملتی ہے۔"
+        }
+      },
+      {
+        "en": "Official Fee Cash / Mobile Wallet",
+        "ur": "سرکاری فیس (نقد یا موبائل والٹ)",
+        "tip": {
+          "en": "Keep exact change; demand a computerized NADRA receipt.",
+          "ur": "پوری رقم رکھیں اور کمپیوٹرائزڈ رسید ضرور لیں۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nadra-renew-cnic",
+    "category": "nadra",
+    "icon": "refresh-cw",
+    "sourceName": "nadra.gov.pk",
+    "sourceUrl": "https://www.nadra.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "CNIC Renewal / Modification / Lost",
+      "ur": "شناختی کارڈ تجدید / ترمیم / گمشدگی"
+    },
+    "shortDesc": {
+      "en": "Renew expired CNIC, update address/marital status, or replace a lost card.",
+      "ur": "میعاد ختم شدہ شناختی کارڈ کی تجدید، پتہ/ازدواجی حیثیت کی تبدیلی یا گمشدہ کارڈ کا اجرا۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "NADRA Counter",
+        "Pak-Identity App (Online)",
+        "e-Sahulat"
+      ],
+      "ur": [
+        "نادرا کاؤنٹر",
+        "پاک آئیڈینٹٹی ایپ (آن لائن)",
+        "ای سہولت"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "Smart CNIC — Normal",
+          "ur": "نارمل"
+        },
+        "fee": 750,
+        "time": {
+          "en": "31 Days",
+          "ur": "31 دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Smart CNIC — Urgent",
+          "ur": "ارجنٹ"
+        },
+        "fee": 1500,
+        "time": {
+          "en": "15 Days",
+          "ur": "15 دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Smart CNIC — Executive",
+          "ur": "ایگزیکٹو"
+        },
+        "fee": 2500,
+        "time": {
+          "en": "7 Days",
+          "ur": "7 دن"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Apply from home via Pak-Identity App OR visit any NADRA center.",
+        "Take a token and present your expired CNIC (or copy if lost).",
+        "Complete biometric verification and new photo.",
+        "Pay the exact official fee and keep your tracking slip."
+      ],
+      "ur": [
+        "گھر بیٹھے پاک آئیڈینٹٹی ایپ سے اپلائی کریں یا قریبی نادرا سینٹر جائیں۔",
+        "ٹوکن لیں اور پرانا شناختی کارڈ (یا گمشدگی کی صورت میں کاپی) دکھائیں۔",
+        "بائیومیٹرک تصدیق اور نئی تصویر مکمل کروائیں۔",
+        "عین سرکاری فیس ادا کریں اور ٹریکنگ رسید سنبھال کر رکھیں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "You do NOT need a police FIR for a simple lost CNIC anymore (only a simple declaration at NADRA). Do not pay agents for fake affidavits.",
+      "ur": "گمشدہ شناختی کارڈ کے لیے اب تھانے کی ایف آئی آر کی ضرورت نہیں۔ باہر بیٹھے ایجنٹوں کو جعلی بیان حلفی کے پیسے نہ دیں۔"
+    },
+    "documents": [
+      {
+        "en": "Original Expired CNIC (or Copy/Number if Lost)",
+        "ur": "اصل پرانا شناختی کارڈ (یا گمشدگی پر نمبر/کاپی)",
+        "tip": {
+          "en": "Even a photo of your old CNIC helps speed up data lookup.",
+          "ur": "پرانے کارڈ کی تصویر بھی ڈیٹا تلاش کرنے میں مدد دیتی ہے۔"
+        }
+      },
+      {
+        "en": "Nikahnama / Utility Bill (Only for Modification)",
+        "ur": "نکاح نامہ / بجلی کا بل (صرف ترمیم کی صورت میں)",
+        "tip": {
+          "en": "Not needed for simple renewal without changes.",
+          "ur": "سادہ تجدید کے لیے اس کی ضرورت نہیں ہوتی۔"
+        }
+      },
+      {
+        "en": "Official Fee",
+        "ur": "سرکاری فیس",
+        "tip": {
+          "en": "Same fee for Normal/Urgent/Executive whether online or in-office.",
+          "ur": "آن لائن اور دفتر دونوں میں سرکاری فیس یکساں ہے۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nadra-bform",
+    "category": "nadra",
+    "icon": "baby",
+    "sourceName": "nadra.gov.pk",
+    "sourceUrl": "https://www.nadra.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "Child Registration Certificate (B-Form)",
+      "ur": "بے فارم / چائلڈ رجسٹریشن سرٹیفکیٹ (CRC)"
+    },
+    "shortDesc": {
+      "en": "Official NADRA registration for children under 18 years of age.",
+      "ur": "18 سال سے کم عمر بچوں کی نادرا میں سرکاری رجسٹریشن۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "NADRA Fee Counter",
+        "Pak-Identity App"
+      ],
+      "ur": [
+        "نادرا فیس کاؤنٹر",
+        "پاک آئیڈینٹٹی ایپ"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "Normal Processing",
+          "ur": "نارمل"
+        },
+        "fee": 50,
+        "time": {
+          "en": "7 Days",
+          "ur": "7 دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Executive Processing",
+          "ur": "ایگزیکٹو"
+        },
+        "fee": 500,
+        "time": {
+          "en": "1–2 Days",
+          "ur": "1 تا 2 دن"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Obtain computerized Birth Certificate from your Union Council first.",
+        "Either parent visits NADRA with original CNICs and the Birth Certificate.",
+        "Complete biometric verification of the parent.",
+        "Pay PKR 50 (Normal) or PKR 500 (Executive) at the official counter."
+      ],
+      "ur": [
+        "پہلے یونین کونسل سے بچے کا کمپیوٹرائزڈ پیدائش سرٹیفکیٹ بنوائیں۔",
+        "والدین میں سے کوئی ایک اصل شناختی کارڈ اور پیدائش سرٹیفکیٹ لے کر نادرا جائیں۔",
+        "والد یا والدہ کی بائیومیٹرک تصدیق کروائیں۔",
+        "سرکاری کاؤنٹر پر 50 روپے (نارمل) یا 500 روپے (ایگزیکٹو) فیس جمع کروائیں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "Normal B-Form fee is ONLY PKR 50! Agents routinely ask for PKR 500–1,000 claiming \"normal is closed\". Always insist on Normal if you are not in a hurry.",
+      "ur": "نارمل بے فارم کی فیس صرف 50 روپے ہے! ایجنٹ اکثر 500 سے 1000 روپے مانگتے ہیں۔ اگر جلدی نہیں تو ہمیشہ نارمل کیٹیگری منتخب کریں۔"
+    },
+    "documents": [
+      {
+        "en": "Computerized Birth Certificate (Union Council)",
+        "ur": "کمپیوٹرائزڈ پیدائش سرٹیفکیٹ (یونین کونسل)",
+        "tip": {
+          "en": "Must be computerized from UC / Cantonment Board.",
+          "ur": "یونین کونسل یا کنٹونمنٹ بورڈ کا کمپیوٹرائزڈ سرٹیفکیٹ لازمی ہے۔"
+        }
+      },
+      {
+        "en": "Original CNICs of Both Parents",
+        "ur": "والد اور والدہ دونوں کے اصل شناختی کارڈ",
+        "tip": {
+          "en": "At least one parent must be present in person.",
+          "ur": "والدین میں سے کم از کم ایک کی موجودگی ضروری ہے۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dgip-passport-5yr",
+    "category": "passport",
+    "icon": "book",
+    "sourceName": "dgip.gov.pk",
+    "sourceUrl": "https://dgip.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "New Passport (36 Pages, 5 Years)",
+      "ur": "نیا پاسپورٹ (36 صفحات، 5 سال)"
+    },
+    "shortDesc": {
+      "en": "Standard Machine Readable Passport (MRP) valid for 5 years.",
+      "ur": "5 سال کی میعاد والا معیاری مشین ریڈ ایبل پاسپورٹ۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "Passport Fee Asaan App (PSID)",
+        "National Bank (NBP) Challan",
+        "1-Link / JazzCash / Easypaisa via PSID"
+      ],
+      "ur": [
+        "پاسپورٹ فیس آسان ایپ (PSID)",
+        "نیشنل بینک (NBP) چالان",
+        "ایزی پیسہ / جاز کیش / بینک ایپ (PSID)"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "Normal (36 Pages, 5 Yr)",
+          "ur": "نارمل (36 صفحات، 5 سال)"
+        },
+        "fee": 4500,
+        "time": {
+          "en": "21 Working Days",
+          "ur": "21 کاروباری دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Urgent (36 Pages, 5 Yr)",
+          "ur": "ارجنٹ (36 صفحات، 5 سال)"
+        },
+        "fee": 7500,
+        "time": {
+          "en": "5 Working Days",
+          "ur": "5 کاروباری دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Fast Track (36 Pages, 5 Yr)",
+          "ur": "فاسٹ ٹریک (36 صفحات، 5 سال)"
+        },
+        "fee": 12500,
+        "time": {
+          "en": "2 Working Days",
+          "ur": "2 کاروباری دن"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Generate your PSID using the official \"Passport Fee Asaan\" app and pay via banking app/Easypaisa/NBP.",
+        "Visit Regional Passport Office with original CNIC and printed PSID receipt.",
+        "Go to Customer Service Counter -> Token -> Photo & Biometrics -> Data Entry.",
+        "Verify your details on screen, attend brief Assistant Director interview, and collect your Token Slip."
+      ],
+      "ur": [
+        "سرکاری \"پاسپورٹ فیس آسان\" ایپ سے PSID بنائیں اور بینک ایپ/ایزی پیسہ یا NBP میں فیس جمع کروائیں۔",
+        "اصل شناختی کارڈ اور ادا شدہ PSID رسید لے کر پاسپورٹ آفس جائیں۔",
+        "کسٹمر سروس کاؤنٹر سے ٹوکن لیں، پھر تصویر، فنگر پرنٹس اور ڈیٹا انٹری کروائیں۔",
+        "اسکرین پر تفصیلات چیک کریں، اسسٹنٹ ڈائریکٹر انٹرویو دیں اور ٹوکن رسید سنبھال لیں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "Photocopy shops outside Passport Offices charge PKR 500–2,000 just to generate a FREE PSID! Download \"Passport Fee Asaan\" yourself in 2 minutes.",
+      "ur": "پاسپورٹ آفس کے باہر فوٹو کاپی شاپس مفت PSID بنانے کے 500 سے 2000 روپے تک چارج کرتی ہیں! خود 2 منٹ میں \"Passport Fee Asaan\" ایپ سے PSID بنائیں۔"
+    },
+    "documents": [
+      {
+        "en": "Original Valid CNIC + 2 Photocopies",
+        "ur": "اصل شناختی کارڈ + 2 فوٹو کاپیاں",
+        "tip": {
+          "en": "CNIC must not be expired.",
+          "ur": "شناختی کارڈ کی میعاد ختم نہ ہوئی ہو۔"
+        }
+      },
+      {
+        "en": "Paid PSID / NBP Bank Challan Receipt",
+        "ur": "ادا شدہ PSID / NBP بینک چالان رسید",
+        "tip": {
+          "en": "Pay online via PSID to skip long NBP bank queues.",
+          "ur": "بینک کی لمبی لائن سے بچنے کے لیے آن لائن PSID سے فیس ادا کریں۔"
+        }
+      },
+      {
+        "en": "NOC (Only if Government Employee)",
+        "ur": "این او سی (صرف سرکاری ملازمین کے لیے)",
+        "tip": {
+          "en": "Not required for students or private-sector citizens.",
+          "ur": "طلبہ اور پرائیویٹ شہریوں کے لیے ضروری نہیں۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dgip-passport-10yr",
+    "category": "passport",
+    "icon": "book-marked",
+    "sourceName": "dgip.gov.pk",
+    "sourceUrl": "https://dgip.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "New Passport (36 Pages, 10 Years)",
+      "ur": "نیا پاسپورٹ (36 صفحات، 10 سال)"
+    },
+    "shortDesc": {
+      "en": "Long-term 10-year validity Machine Readable Passport for adults (15+ years).",
+      "ur": "15 سال سے زائد عمر کے شہریوں کے لیے 10 سالہ میعاد والا پاسپورٹ۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "Passport Fee Asaan App (PSID)",
+        "NBP Bank Challan",
+        "1-Link Banking"
+      ],
+      "ur": [
+        "پاسپورٹ فیس آسان ایپ (PSID)",
+        "نیشنل بینک چالان",
+        "آن لائن بینکنگ"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "Normal (36 Pages, 10 Yr)",
+          "ur": "نارمل (36 صفحات، 10 سال)"
+        },
+        "fee": 6700,
+        "time": {
+          "en": "21 Working Days",
+          "ur": "21 کاروباری دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Urgent (36 Pages, 10 Yr)",
+          "ur": "ارجنٹ (36 صفحات، 10 سال)"
+        },
+        "fee": 11200,
+        "time": {
+          "en": "5 Working Days",
+          "ur": "5 کاروباری دن"
+        }
+      },
+      {
+        "name": {
+          "en": "Fast Track (36 Pages, 10 Yr)",
+          "ur": "فاسٹ ٹریک (36 صفحات، 10 سال)"
+        },
+        "fee": 18700,
+        "time": {
+          "en": "2 Working Days",
+          "ur": "2 کاروباری دن"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Generate 10-Year PSID via Passport Fee Asaan App and pay electronically.",
+        "Visit Passport Office with Original CNIC and paid receipt.",
+        "Complete Token -> Photo -> Biometrics -> Data Entry -> Interview.",
+        "Collect your passport on the date printed on your slip."
+      ],
+      "ur": [
+        "پاسپورٹ فیس آسان ایپ سے 10 سالہ پاسپورٹ کا PSID بنائیں اور فیس ادا کریں۔",
+        "اصل شناختی کارڈ اور رسید لے کر پاسپورٹ آفس تشریف لے جائیں۔",
+        "ٹوکن، تصویر، بائیومیٹرک، ڈیٹا انٹری اور انٹرویو مکمل کروائیں۔",
+        "رسید پر درج تاریخ کو اپنا پاسپورٹ وصول کریں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "Agents often tell first-time applicants that 10-year passports require \"special approval\" for extra money. Any adult (15+) can apply directly at official rates.",
+      "ur": "ایجنٹ اکثر کہتے ہیں کہ 10 سالہ پاسپورٹ کے لیے \"خصوصی منظوری\" چاہیے۔ 15 سال سے زائد ہر شہری سرکاری فیس پر براہِ راست اپلائی کر سکتا ہے۔"
+    },
+    "documents": [
+      {
+        "en": "Original Valid CNIC + 2 Photocopies",
+        "ur": "اصل شناختی کارڈ + 2 فوٹو کاپیاں",
+        "tip": {
+          "en": "Ensure your CNIC is valid.",
+          "ur": "یقینی بنائیں کہ شناختی کارڈ کارآمد ہے۔"
+        }
+      },
+      {
+        "en": "Paid PSID / NBP Receipt",
+        "ur": "ادا شدہ PSID / بینک رسید",
+        "tip": {
+          "en": "Double-check that \"10 Years\" is selected on PSID.",
+          "ur": "PSID پر 10 سال کی مدت ضرور چیک کر لیں۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dgip-epassport-5yr",
+    "category": "passport",
+    "icon": "cpu",
+    "sourceName": "dgip.gov.pk",
+    "sourceUrl": "https://dgip.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "New e-Passport (36 Pages, 5 Years)",
+      "ur": "نیا ای پاسپورٹ (36 صفحات، 5 سال)"
+    },
+    "shortDesc": {
+      "en": "Biometric chip-enabled Pakistani e-Passport for faster international e-gates.",
+      "ur": "بائیومیٹرک چپ والا جدید پاکستانی ای پاسپورٹ۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "Passport Fee Asaan App (PSID)",
+        "NBP Designated Branches"
+      ],
+      "ur": [
+        "پاسپورٹ فیس آسان ایپ (PSID)",
+        "نیشنل بینک نامزد برانچز"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "e-Passport Normal (5 Yr)",
+          "ur": "ای پاسپورٹ نارمل (5 سال)"
+        },
+        "fee": 9000,
+        "time": {
+          "en": "21 Working Days",
+          "ur": "21 کاروباری دن"
+        }
+      },
+      {
+        "name": {
+          "en": "e-Passport Urgent (5 Yr)",
+          "ur": "ای پاسپورٹ ارجنٹ (5 سال)"
+        },
+        "fee": 15000,
+        "time": {
+          "en": "5 Working Days",
+          "ur": "5 کاروباری دن"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Select \"e-Passport\" category in Passport Fee Asaan App and pay PSID.",
+        "Visit an e-Passport enabled Regional Passport Office.",
+        "Complete Biometrics, Photo, Data Entry & AD Interview.",
+        "Track status via SMS and collect your chip-enabled e-Passport."
+      ],
+      "ur": [
+        "پاسپورٹ فیس آسان ایپ میں \"e-Passport\" منتخب کر کے PSID ادا کریں۔",
+        "ای پاسپورٹ کی سہولت والے قریبی پاسپورٹ آفس جائیں۔",
+        "بائیومیٹرک، تصویر، ڈیٹا انٹری اور انٹرویو مکمل کروائیں۔",
+        "ایس ایم ایس کے ذریعے اسٹیٹس چیک کریں اور پاسپورٹ وصول کریں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "No extra \"chip activation fee\" exists! The official PKR 9,000 (Normal) or PKR 15,000 (Urgent) covers everything.",
+      "ur": "کوئی اضافی \"چپ ایکٹیویشن فیس\" نہیں ہوتی! 9,000 (نارمل) یا 15,000 (ارجنٹ) میں سب کچھ شامل ہے۔"
+    },
+    "documents": [
+      {
+        "en": "Original Valid CNIC + 2 Photocopies",
+        "ur": "اصل شناختی کارڈ + 2 فوٹو کاپیاں",
+        "tip": {
+          "en": "Mandatory for biometric verification.",
+          "ur": "بائیومیٹرک تصدیق کے لیے لازمی ہے۔"
+        }
+      },
+      {
+        "en": "Paid e-Passport PSID Receipt",
+        "ur": "ادا شدہ ای پاسپورٹ PSID رسید",
+        "tip": {
+          "en": "Make sure e-Passport is selected, not regular MRP.",
+          "ur": "یقینی بنائیں کہ چالان ای پاسپورٹ کا بنا ہے۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dlims-learner",
+    "category": "dlims",
+    "icon": "graduation-cap",
+    "sourceName": "dlims.punjab.gov.pk",
+    "sourceUrl": "https://dlims.punjab.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "Punjab Learner Driving Permit",
+      "ur": "پنجاب لرنر ڈرائیونگ پرمٹ (موٹر سائیکل / کار)"
+    },
+    "shortDesc": {
+      "en": "Mandatory first step for Punjab driving licence. Instant online issuance! Eligible for road test after 42 days.",
+      "ur": "پنجاب میں ڈرائیونگ لائسنس کا پہلا مرحلہ۔ آن لائن فوری اجرا! 42 دن بعد ریگولر ٹیسٹ کے اہل۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "e-Pay Punjab (PSID)",
+        "JazzCash / Easypaisa / Bank App",
+        "Khidmat Markaz"
+      ],
+      "ur": [
+        "ای پے پنجاب (PSID)",
+        "جاز کیش / ایزی پیسہ / بینک ایپ",
+        "خدمت مرکز"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "Motorcycle Learner (1 Year)",
+          "ur": "موٹر سائیکل لرنر (1 سال)"
+        },
+        "fee": 500,
+        "time": {
+          "en": "Instant (Online PDF)",
+          "ur": "فوری (آن لائن پی ڈی ایف)"
+        }
+      },
+      {
+        "name": {
+          "en": "Car / Jeep Learner (1 Year)",
+          "ur": "کار / جیپ لرنر (1 سال)"
+        },
+        "fee": 500,
+        "time": {
+          "en": "Instant (Online PDF)",
+          "ur": "فوری (آن لائن پی ڈی ایف)"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Visit dlims.punjab.gov.pk on your phone or visit nearest Police Khidmat Markaz.",
+        "Create an account, enter CNIC details, and upload a clear front-facing photo.",
+        "Generate PSID (PKR 500 per category) and pay via JazzCash, Easypaisa, or Bank App.",
+        "Download and print your official Learner Permit immediately! Wait 42 days for Regular Test."
+      ],
+      "ur": [
+        "اپنے موبائل پر dlims.punjab.gov.pk کھولیں یا قریبی پولیس خدمت مرکز جائیں۔",
+        "اکاؤنٹ بنائیں، شناختی کارڈ کی تفصیلات درج کریں اور واضح تصویر اپ لوڈ کریں۔",
+        "500 روپے کا PSID بنائیں اور جاز کیش، ایزی پیسہ یا بینک ایپ سے ادا کریں۔",
+        "فوراً اپنا لرنر پرمٹ ڈاؤن لوڈ کریں! 42 دن بعد آپ ریگولر ٹیسٹ دے سکیں گے۔"
+      ]
+    },
+    "redFlags": {
+      "en": "Agents outside Khidmat Markaz charge PKR 1,500–2,500 for a Learner Permit that takes 5 minutes and PKR 500 online from your phone!",
+      "ur": "خدمت مرکز کے باہر ایجنٹ لرنر پرمٹ کے 1500 سے 2500 روپے مانگتے ہیں حالانکہ یہ آپ کے موبائل سے صرف 500 روپے اور 5 منٹ میں بن جاتا ہے!"
+    },
+    "documents": [
+      {
+        "en": "Original Valid CNIC (Age 18+)",
+        "ur": "اصل شناختی کارڈ (عمر 18+)",
+        "tip": {
+          "en": "Upload clear front and back photos online.",
+          "ur": "آن لائن فرنٹ اور بیک کی صاف تصاویر اپ لوڈ کریں۔"
+        }
+      },
+      {
+        "en": "Passport-size Photo (White/Blue background)",
+        "ur": "پاسپورٹ سائز تصویر",
+        "tip": {
+          "en": "Can be taken directly with your smartphone camera.",
+          "ur": "موبائل کیمرے سے بھی واضح تصویر لی جا سکتی ہے۔"
+        }
+      },
+      {
+        "en": "e-Pay Punjab PSID (PKR 500)",
+        "ur": "ای پے پنجاب PSID (500 روپے)",
+        "tip": {
+          "en": "Never pay cash to anyone outside the center.",
+          "ur": "باہر کسی کو نقد پیسے نہ دیں۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dlims-regular-bike",
+    "category": "dlims",
+    "icon": "bike",
+    "sourceName": "dlims.punjab.gov.pk",
+    "sourceUrl": "https://dlims.punjab.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "Punjab Regular Licence — Motorcycle",
+      "ur": "پنجاب ریگولر ڈرائیونگ لائسنس — موٹر سائیکل"
+    },
+    "shortDesc": {
+      "en": "First-time regular motorcycle driving licence after completing 42 days on Learner.",
+      "ur": "لرنر کے 42 دن مکمل ہونے کے بعد موٹر سائیکل کا پہلا ریگولر لائسنس۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "e-Pay Punjab (PSID)",
+        "1-Link Banking / Mobile Wallets"
+      ],
+      "ur": [
+        "ای پے پنجاب (PSID)",
+        "آن لائن بینکنگ / موبائل والٹ"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "1-Year Validity",
+          "ur": "1 سالہ میعاد"
+        },
+        "fee": 980,
+        "time": {
+          "en": "7–14 Days (e-Card Instant)",
+          "ur": "7 تا 14 دن (ای کارڈ فوری)"
+        }
+      },
+      {
+        "name": {
+          "en": "3-Year Validity",
+          "ur": "3 سالہ میعاد"
+        },
+        "fee": 1880,
+        "time": {
+          "en": "7–14 Days (e-Card Instant)",
+          "ur": "7 تا 14 دن (ای کارڈ فوری)"
+        }
+      },
+      {
+        "name": {
+          "en": "5-Year Validity",
+          "ur": "5 سالہ میعاد"
+        },
+        "fee": 2780,
+        "time": {
+          "en": "7–14 Days (e-Card Instant)",
+          "ur": "7 تا 14 دن (ای کارڈ فوری)"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Ensure your Learner Permit is at least 42 days old.",
+        "Visit Traffic Driving Test Center with CNIC, Learner Print, and your motorcycle.",
+        "Pass the computerized Road Signs Test (MCQs) and practical driving track test.",
+        "Pay the official PSID fee (1, 3, or 5 years) via e-Pay Punjab and download your e-Licence."
+      ],
+      "ur": [
+        "یقینی بنائیں کہ آپ کے لرنر پرمٹ کو کم از کم 42 دن ہو چکے ہیں۔",
+        "اصل شناختی کارڈ، لرنر پرنٹ اور اپنی موٹر سائیکل لے کر ڈرائیونگ ٹیسٹ سینٹر جائیں۔",
+        "کمپیوٹرائزڈ ٹریفک اشاروں کا ٹیسٹ اور پریکٹیکل ڈرائیونگ ٹیسٹ پاس کریں۔",
+        "ای پے پنجاب کے ذریعے سرکاری PSID فیس ادا کریں اور اپنا ای لائسنس حاصل کریں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "Beware of \"guaranteed pass without test\" scams! Touts take PKR 5,000–10,000 and hand out fake cards. Always pass the official test and verify on dlims.punjab.gov.pk.",
+      "ur": "\"بغیر ٹیسٹ لائسنس\" کے جھانسے میں نہ آئیں! ایجنٹ 5 سے 10 ہزار لے کر جعلی کارڈ دے دیتے ہیں۔ ہمیشہ خود ٹیسٹ دیں اور dlims.punjab.gov.pk پر تصدیق کریں۔"
+    },
+    "documents": [
+      {
+        "en": "Original CNIC + Photocopy",
+        "ur": "اصل شناختی کارڈ + فوٹو کاپی",
+        "tip": {
+          "en": "Mandatory for entry and verification.",
+          "ur": "داخلی اور تصدیق کے لیے لازمی ہے۔"
+        }
+      },
+      {
+        "en": "Valid Learner Permit (42+ Days Old)",
+        "ur": "لرنر پرمٹ (کم از کم 42 دن پرانا)",
+        "tip": {
+          "en": "Print the PDF from DLIMS portal.",
+          "ur": "DLIMS پورٹل سے پرنٹ ساتھ رکھیں۔"
+        }
+      },
+      {
+        "en": "Blood Group Report",
+        "ur": "بلڈ گروپ رپورٹ",
+        "tip": {
+          "en": "Required to print your blood group on the licence.",
+          "ur": "لائسنس پر بلڈ گروپ درج کرنے کے لیے ضروری ہے۔"
+        }
+      },
+      {
+        "en": "Your Own Motorcycle + Helmet",
+        "ur": "اپنی موٹر سائیکل اور ہیلمٹ",
+        "tip": {
+          "en": "Helmet is strictly required for the practical test.",
+          "ur": "پریکٹیکل ٹیسٹ کے لیے ہیلمٹ پہننا لازمی ہے۔"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dlims-regular-car",
+    "category": "dlims",
+    "icon": "car",
+    "sourceName": "dlims.punjab.gov.pk",
+    "sourceUrl": "https://dlims.punjab.gov.pk",
+    "lastChecked": {
+      "en": "Dec 2026",
+      "ur": "دسمبر 2026"
+    },
+    "title": {
+      "en": "Punjab Regular Licence — Car / Jeep",
+      "ur": "پنجاب ریگولر ڈرائیونگ لائسنس — کار / جیپ"
+    },
+    "shortDesc": {
+      "en": "First-time regular Car/Jeep (LTV/Motorcar) driving licence in Punjab.",
+      "ur": "پنجاب میں کار / جیپ کا پہلا ریگولر ڈرائیونگ لائسنس۔"
+    },
+    "paymentChannels": {
+      "en": [
+        "e-Pay Punjab (PSID)",
+        "1-Link Banking / Mobile Wallets"
+      ],
+      "ur": [
+        "ای پے پنجاب (PSID)",
+        "آن لائن بینکنگ / موبائل والٹ"
+      ]
+    },
+    "tiers": [
+      {
+        "name": {
+          "en": "1-Year Validity",
+          "ur": "1 سالہ میعاد"
+        },
+        "fee": 1850,
+        "time": {
+          "en": "7–14 Days (e-Card Instant)",
+          "ur": "7 تا 14 دن (ای کارڈ فوری)"
+        }
+      },
+      {
+        "name": {
+          "en": "3-Year Validity",
+          "ur": "3 سالہ میعاد"
+        },
+        "fee": 4550,
+        "time": {
+          "en": "7–14 Days (e-Card Instant)",
+          "ur": "7 تا 14 دن (ای کارڈ فوری)"
+        }
+      },
+      {
+        "name": {
+          "en": "5-Year Validity",
+          "ur": "5 سالہ میعاد"
+        },
+        "fee": 7250,
+        "time": {
+          "en": "7–14 Days (e-Card Instant)",
+          "ur": "7 تا 14 دن (ای کارڈ فوری)"
+        }
+      }
+    ],
+    "steps": {
+      "en": [
+        "Verify your Car Learner Permit has completed 42 days.",
+        "Visit Traffic Testing Center with CNIC, Learner, Medical/Blood Group, and car.",
+        "Pass the Road Sign Test (60%+ score) and Reverse-L Practical Track Test.",
+        "Pay official PSID via e-Pay Punjab; receive instant e-Licence + card via courier."
+      ],
+      "ur": [
+        "یقینی بنائیں کہ کار لرنر پرمٹ کو 42 دن مکمل ہو چکے ہیں۔",
+        "شناختی کارڈ، لرنر، بلڈ گروپ رپورٹ اور کار لے کر ٹیسٹ سینٹر جائیں۔",
+        "ٹریفک اشاروں کا ٹیسٹ اور ریورس پارکنگ (L-Shape) پریکٹیکل ٹیسٹ پاس کریں۔",
+        "ای پے پنجاب سے PSID ادا کریں اور فوری ای لائسنس حاصل کریں۔"
+      ]
+    },
+    "redFlags": {
+      "en": "Outside \"driving school agents\" often demand PKR 10,000–18,000 promising to clear your test. The official 1-year fee is only PKR 1,850!",
+      "ur": "باہر کھڑے ایجنٹ ٹیسٹ پاس کروانے کے نام پر 10 سے 18 ہزار روپے مانگتے ہیں، جبکہ 1 سال کی سرکاری فیس صرف 1,850 روپے ہے!"
+    },
+    "documents": [
+      {
+        "en": "Original CNIC + Photocopy",
+        "ur": "اصل شناختی کارڈ + فوٹو کاپی",
+        "tip": {
+          "en": "Must be valid.",
+          "ur": "کارآمد ہونا ضروری ہے۔"
+        }
+      },
+      {
+        "en": "Valid Car Learner Permit (42+ Days Old)",
+        "ur": "کار لرنر پرمٹ (42 دن پرانا)",
+        "tip": {
+          "en": "Keep printed copy handy.",
+          "ur": "پرنٹ شدہ کاپی ساتھ رکھیں۔"
+        }
+      },
+      {
+        "en": "Blood Group & Medical Fitness Certificate",
+        "ur": "بلڈ گروپ اور میڈیکل فٹنس سرٹیفکیٹ",
+        "tip": {
+          "en": "Medical fitness is required if age is 50+.",
+          "ur": "50 سال سے زائد عمر کے لیے میڈیکل فٹنس لازمی ہے۔"
+        }
+      }
+    ]
+  }
+]

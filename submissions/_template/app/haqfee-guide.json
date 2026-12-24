@@ -1,0 +1,173 @@
+{
+  "cities": [
+    "Lahore",
+    "Rawalpindi",
+    "Faisalabad",
+    "Multan",
+    "Gujranwala",
+    "Sialkot",
+    "Bahawalpur",
+    "Sargodha",
+    "Sheikhupura",
+    "Gujrat",
+    "Islamabad",
+    "Karachi",
+    "Peshawar",
+    "Quetta"
+  ],
+  "whoAsked": [
+    {
+      "id": "agent",
+      "en": "Outside Agent / Tout",
+      "ur": "باہر کھڑا ایجنٹ / ٹاؤٹ"
+    },
+    {
+      "id": "shop",
+      "en": "Photocopy / Form Shop",
+      "ur": "فوٹو کاپی / فارم شاپ"
+    },
+    {
+      "id": "staff",
+      "en": "Office Counter Staff",
+      "ur": "دفتر کا کاؤنٹر عملہ"
+    },
+    {
+      "id": "helper",
+      "en": "Queue / Parking Helper",
+      "ur": "لائن / پارکنگ ہیلپر"
+    },
+    {
+      "id": "online",
+      "en": "Online / WhatsApp Scammer",
+      "ur": "آن لائن / واٹس ایپ دھوکہ باز"
+    }
+  ],
+  "scripts": [
+    {
+      "title": {
+        "en": "When an Agent Approaches Outside",
+        "ur": "جب باہر کوئی ایجنٹ روکے"
+      },
+      "en": "\"Thank you, I already know the official fee and steps. I will pay directly at the official government counter via PSID.\"",
+      "ur": "\"شکریہ، مجھے سرکاری فیس اور طریقہ کار معلوم ہے۔ میں خود سرکاری کاؤنٹر یا PSID کے ذریعے فیس جمع کرواؤں گا۔\""
+    },
+    {
+      "title": {
+        "en": "When Asked for Extra Cash at Counter",
+        "ur": "جب کاؤنٹر پر اضافی نقد رقم مانگی جائے"
+      },
+      "en": "\"Could you please give me the official computerized challan or PSID slip showing this exact amount?\"",
+      "ur": "\"براہ کرم مجھے اس رقم کا سرکاری کمپیوٹرائزڈ چالان یا PSID رسید دے دیں تاکہ میں سرکاری فیس ادا کر سکوں۔\""
+    },
+    {
+      "title": {
+        "en": "When Told \"System is Down, Pay Extra\"",
+        "ur": "جب کہا جائے \"سسٹم بند ہے، اضافی پیسے دیں\""
+      },
+      "en": "\"No problem, I will wait for the official system or apply online via the official government app.\"",
+      "ur": "\"کوئی بات نہیں، میں سرکاری سسٹم بحال ہونے کا انتظار کر لوں گا یا سرکاری ایپ سے آن لائن اپلائی کر لوں گا۔\""
+    }
+  ],
+  "portals": [
+    {
+      "name": "Pak-Identity (NADRA)",
+      "url": "https://id.nadra.gov.pk",
+      "desc": {
+        "en": "Apply/Renew CNIC & B-Form online",
+        "ur": "شناختی کارڈ اور بے فارم آن لائن بنوائیں"
+      }
+    },
+    {
+      "name": "Online Passport (DGIP)",
+      "url": "https://onlinemrp.dgip.gov.pk",
+      "desc": {
+        "en": "Renew passport & track status",
+        "ur": "پاسپورٹ تجدید اور اسٹیٹس چیک کریں"
+      }
+    },
+    {
+      "name": "DLIMS Punjab Online",
+      "url": "https://dlims.punjab.gov.pk",
+      "desc": {
+        "en": "Instant Learner & e-Licence",
+        "ur": "فوری لرنر پرمٹ اور ای لائسنس"
+      }
+    },
+    {
+      "name": "e-Pay Punjab",
+      "url": "https://epay.punjab.gov.pk",
+      "desc": {
+        "en": "Pay official PSID fees digitally",
+        "ur": "سرکاری PSID فیس آن لائن ادا کریں"
+      }
+    }
+  ],
+  "helplines": [
+    {
+      "name": {
+        "en": "Punjab Anti-Corruption (ACE)",
+        "ur": "پنجاب اینٹی کرپشن ہیلپ لائن"
+      },
+      "num": "0800-09999",
+      "desc": {
+        "en": "Report bribery in Punjab govt offices",
+        "ur": "پنجاب کے سرکاری دفاتر میں رشوت کی شکایت"
+      }
+    },
+    {
+      "name": {
+        "en": "NADRA Official Helpline",
+        "ur": "نادرا آفیشل ہیلپ لائن"
+      },
+      "num": "1777",
+      "desc": {
+        "en": "Complaints regarding CNIC / B-Form",
+        "ur": "شناختی کارڈ اور بے فارم سے متعلق شکایات"
+      }
+    },
+    {
+      "name": {
+        "en": "DGIP Passport Helpline",
+        "ur": "پاسپورٹ آفس ہیلپ لائن"
+      },
+      "num": "051-111-344-777",
+      "desc": {
+        "en": "Passport delays or agent complaints",
+        "ur": "پاسپورٹ تاخیر یا ایجنٹ کی شکایت"
+      }
+    },
+    {
+      "name": {
+        "en": "Punjab Traffic / DLIMS",
+        "ur": "پنجاب ٹریفک پولیس / DLIMS"
+      },
+      "num": "1915",
+      "desc": {
+        "en": "Driving licence & Khidmat Markaz help",
+        "ur": "ڈرائیونگ لائسنس اور خدمت مرکز شکایات"
+      }
+    },
+    {
+      "name": {
+        "en": "FIA Anti-Corruption Wing",
+        "ur": "ایف آئی اے اینٹی کرپشن"
+      },
+      "num": "1991",
+      "desc": {
+        "en": "Federal offices (NADRA/Passport) bribery",
+        "ur": "وفاقی اداروں (نادرا/پاسپورٹ) میں رشوت کی شکایت"
+      }
+    },
+    {
+      "name": {
+        "en": "Pakistan Citizen Portal",
+        "ur": "پاکستان سٹیزن پورٹل"
+      },
+      "num": "App (iOS/Android)",
+      "desc": {
+        "en": "Official PMDU complaint tracking app",
+        "ur": "وزیر اعظم شکایت پورٹل ایپ"
+      }
+    }
+  ]
+}
