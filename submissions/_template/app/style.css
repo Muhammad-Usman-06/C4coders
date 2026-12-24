@@ -1,0 +1,28 @@
+/* Base Font Switching for LTR (English) and RTL (Urdu) */
+    html[dir="ltr"] body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    html[dir="rtl"] body {
+      font-family: 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.75;
+    }
+
+    /* Smooth transitions & micro-animations */
+    .fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hide scrollbar for horizontal pill nav on mobile */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Print Styling for Document Checklist */
+    @media print {
+      header, nav, footer, .no-print { display: none !important; }
+      body { background: white !important; color: black !important; }
+      #print-checklist-area { box-shadow: none !important; border: 1px solid #ccc !important; }
+    }
