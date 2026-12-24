@@ -1,0 +1,44 @@
+[
+  {
+    "service": "cnic",
+    "variant": 0,
+    "city": "Lahore",
+    "amount": 900
+  },
+  {
+    "service": "cnic",
+    "variant": 0,
+    "city": "Lahore",
+    "amount": 1200
+  },
+  {
+    "service": "passport",
+    "variant": 0,
+    "city": "Lahore",
+    "amount": 5500
+  },
+  {
+    "service": "licence",
+    "variant": 0,
+    "city": "Lahore",
+    "amount": 800
+  },
+  {
+    "service": "passport",
+    "variant": 0,
+    "city": "Lahore",
+    "amount": 6000
+  },
+  {
+    "service": "cnic",
+    "variant": 0,
+    "city": "Lahore",
+    "amount": 1000
+  },
+  {
+    "service": "cnic",
+    "variant": 0,
+    "city": "lahore",
+    "amount": 4000
+  }
+]
